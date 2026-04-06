@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillUp — Онлайн-курсы и профессии | Обучение с трудоустройством</title>
+    <meta name="description" content="SkillUp — онлайн-школа с курсами по программированию, дизайну, маркетингу, аналитике. Обучение с нуля до трудоустройства. Сертификаты, менторы, живые вебинары.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+    <div class="container hdr">
+        <a href="#" class="logo" id="logoBtn">
+            <div class="logo-icon">S</div>
+            <span>Skill<strong>Up</strong></span>
+        </a>
+        <nav class="main-nav">
+            <div class="nav-item has-dropdown">
+                <span class="nav-link">Направления <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                <div class="dropdown">
+                    <div class="dropdown-inner">
+                        <a href="#" class="dd-item" data-cat="all">🎓 Все курсы</a>
+                        <a href="#" class="dd-item" data-cat="programming">💻 Программирование</a>
+                        <a href="#" class="dd-item" data-cat="design">🎨 Дизайн</a>
+                        <a href="#" class="dd-item" data-cat="marketing">📣 Маркетинг</a>
+                        <a href="#" class="dd-item" data-cat="analytics">📊 Аналитика</a>
+                        <a href="#" class="dd-item" data-cat="management">🗂 Менеджмент</a>
+                        <a href="#" class="dd-item" data-cat="testing">🔍 Тестирование</a>
+                        <a href="#" class="dd-item" data-cat="gamedev">🎮 Геймдев</a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="nav-link" data-page="events">Мероприятия</a>
+            <a href="#" class="nav-link" data-page="blog">Журнал</a>
+            <a href="#" class="nav-link" data-page="career">Трудоустройство</a>
+            <a href="#" class="nav-link" data-page="about">О нас</a>
+        </nav>
+        <div class="hdr-actions">
+            <div class="search-wrap">
+                <input type="text" class="hdr-search" id="hdrSearch" placeholder="Найти курс...">
+                <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <button class="btn-outline-hdr" id="loginBtn">Войти</button>
+            <button class="btn-primary-hdr" id="registerBtn">Начать бесплатно</button>
+        </div>
+    </div>
+</header>
+
+<!-- СТРАНИЦА: ГЛАВНАЯ -->
+<div id="page-home" class="page active">
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape s1"></div>
+            <div class="shape s2"></div>
+            <div class="shape s3"></div>
+        </div>
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <div class="hero-badge">🔥 Более 50 000 выпускников</div>
+                <h1>Освой IT-профессию<br>и найди работу <span class="accent">за 6 месяцев</span></h1>
+                <p class="hero-sub">Онлайн-курсы по программированию, дизайну, маркетингу и аналитике от практикующих экспертов. Учись и работай — в любое время.</p>
+                <div class="hero-btns">
+                    <button class="btn-hero-primary" id="heroStartBtn">Выбрать курс</button>
+                    <button class="btn-hero-outline" id="heroProfBtn">Подобрать профессию</button>
+                </div>
+                <div class="hero-trust">
+                    <div class="ht-item"><strong>120+</strong><span>курсов</span></div>
+                    <div class="ht-div"></div>
+                    <div class="ht-item"><strong>92%</strong><span>трудоустраиваются</span></div>
+                    <div class="ht-div"></div>
+                    <div class="ht-item"><strong>4.8 ★</strong><span>средний рейтинг</span></div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <div class="hc-header">
+                        <div class="hc-avatar" style="background:#6c63ff">ПР</div>
+                        <div>
+                            <div class="hc-name">Python-разработчик</div>
+                            <div class="hc-rating">★★★★★ 4.9 (2 847 отзывов)</div>
+                        </div>
+                    </div>
+                    <div class="progress-label">Прогресс курса</div>
+                    <div class="progress-bar"><div class="progress-fill" style="width:68%"></div></div>
+                    <div class="hc-meta">68% выполнено • 14 из 20 модулей</div>
+                    <div class="hc-badges">
+                        <span class="hc-badge">🏆 Сертификат</span>
+                        <span class="hc-badge">👨‍💼 Ментор</span>
+                        <span class="hc-badge">💼 Трудоустройство</span>
+                    </div>
+                </div>
+                <div class="hero-mini-cards">
+                    <div class="hmc">📈 Зарплата после: <strong>от 120 000 ₽</strong></div>
+                    <div class="hmc">🕐 Длительность: <strong>6 месяцев</strong></div>
+                    <div class="hmc">👥 Поток стартует <strong>скоро</strong></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КАТЕГОРИИ -->
+    <section class="categories-bar">
+        <div class="container">
+            <div class="cats-scroll">
+                <button class="cat-btn active" data-cat="all">Все курсы</button>
+                <button class="cat-btn" data-cat="programming">💻 Программирование</button>
+                <button class="cat-btn" data-cat="design">🎨 Дизайн</button>
+                <button class="cat-btn" data-cat="marketing">📣 Маркетинг</button>
+                <button class="cat-btn" data-cat="analytics">📊 Аналитика</button>
+                <button class="cat-btn" data-cat="management">🗂 Менеджмент</button>
+                <button class="cat-btn" data-cat="testing">🔍 Тестирование</button>
+                <button class="cat-btn" data-cat="gamedev">🎮 Геймдев</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- КУРСЫ -->
+    <section class="section courses-section" id="coursesSection">
+        <div class="container">
+            <div class="section-hdr">
+                <div>
+                    <h2 id="coursesTitle">Все курсы и профессии</h2>
+                    <p id="coursesSubtitle">Выберите направление и начните учиться прямо сейчас</p>
+                </div>
+                <div class="filter-sort">
+                    <select class="sort-select" id="courseSort">
+                        <option value="popular">По популярности</option>
+                        <option value="price-asc">Цена: по возрастанию</option>
+                        <option value="price-desc">Цена: по убыванию</option>
+                        <option value="rating">По рейтингу</option>
+                        <option value="duration">По длительности</option>
+                    </select>
+                    <div class="view-btns">
+                        <button class="vb active" id="vbGrid">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="1" width="6" height="6"/><rect x="9" y="1" width="6" height="6"/><rect x="1" y="9" width="6" height="6"/><rect x="9" y="9" width="6" height="6"/></svg>
+                        </button>
+                        <button class="vb" id="vbList">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="2" width="14" height="3"/><rect x="1" y="7" width="14" height="3"/><rect x="1" y="12" width="14" height="3"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="courses-grid" id="coursesGrid"></div>
+            <button class="btn-load-more" id="loadMoreBtn">Показать ещё курсы</button>
+        </div>
+    </section>
+
+    <!-- ПОЧЕМУ МЫ -->
+    <section class="why-section section">
+        <div class="container">
+            <h2 class="text-center">Почему выбирают SkillUp</h2>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">🎯</div>
+                    <h3>Обучение с нуля</h3>
+                    <p>Не нужно иметь опыт. Мы объясняем с самых основ и ведём до профессионального уровня.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">👨‍💼</div>
+                    <h3>Наставники-практики</h3>
+                    <p>Каждый преподаватель — действующий специалист из ведущих компаний: Яндекс, VK, Сбер, Mail.ru.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">💼</div>
+                    <h3>Гарантия трудоустройства</h3>
+                    <p>Помогаем составить резюме, подготовиться к интервью и найти работу. 92% выпускников трудоустраиваются.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">📱</div>
+                    <h3>Учись откуда угодно</h3>
+                    <p>Доступ с любого устройства. Записи всех вебинаров хранятся 12 месяцев. Учись в своём темпе.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">🏆</div>
+                    <h3>Сертификат о профессии</h3>
+                    <p>Диплом SkillUp признаётся работодателями. Добавь его в резюме и LinkedIn.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">🤝</div>
+                    <h3>Рассрочка без %</h3>
+                    <p>Можно оплатить частями — без банковских процентов. Начни учиться уже сегодня.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ИСТОРИИ УСПЕХА -->
+    <section class="success-section section">
+        <div class="container">
+            <h2 class="text-center">Истории наших выпускников</h2>
+            <p class="section-sub text-center">Реальные люди — реальные результаты</p>
+            <div class="success-grid" id="successGrid"></div>
+        </div>
+    </section>
+
+    <!-- CTA БАННЕР -->
+    <section class="cta-section">
+        <div class="container cta-inner">
+            <div class="cta-text">
+                <h2>Не знаешь с чего начать?</h2>
+                <p>Пройди бесплатный тест — мы подберём профессию под твои интересы и возможности за 5 минут</p>
+            </div>
+            <button class="btn-cta" id="profTestBtn">Пройти тест бесплатно →</button>
+        </div>
+    </section>
+
+    <!-- СТАТИСТИКА -->
+    <section class="stats-section section">
+        <div class="container stats-grid">
+            <div class="stat-card"><div class="sc-num">50 000+</div><div class="sc-label">Выпускников</div></div>
+            <div class="stat-card"><div class="sc-num">120+</div><div class="sc-label">Курсов и профессий</div></div>
+            <div class="stat-card"><div class="sc-num">500+</div><div class="sc-label">Компаний-партнёров</div></div>
+            <div class="stat-card"><div class="sc-num">92%</div><div class="sc-label">Трудоустраиваются</div></div>
+            <div class="stat-card"><div class="sc-num">4.8/5</div><div class="sc-label">Средний рейтинг</div></div>
+            <div class="stat-card"><div class="sc-num">7 лет</div><div class="sc-label">На рынке</div></div>
+        </div>
+    </section>
+</div>
+
+<!-- СТРАНИЦА: КАТАЛОГ КУРСОВ (при клике на направление) -->
+<div id="page-catalog" class="page">
+    <div class="catalog-page-header">
+        <div class="container">
+            <h1 id="catalogPageTitle">Все курсы</h1>
+            <p id="catalogPageSub">Выберите подходящий курс</p>
+        </div>
+    </div>
+    <div class="container catalog-layout">
+        <aside class="catalog-sidebar">
+            <h3>Фильтры</h3>
+            <div class="cf-group-s">
+                <label class="cf-label">Направление</label>
+                <div class="checkbox-filt" id="catFilter"></div>
+            </div>
+            <div class="cf-group-s">
+                <label class="cf-label">Формат</label>
+                <label><input type="checkbox" id="fVideo" checked> Видеокурс</label>
+                <label><input type="checkbox" id="fLive"> Живые вебинары</label>
+                <label><input type="checkbox" id="fMentor"> С ментором</label>
+            </div>
+            <div class="cf-group-s">
+                <label class="cf-label">Уровень</label>
+                <div class="rb-group">
+                    <label><input type="radio" name="level" value="all" checked> Любой</label>
+                    <label><input type="radio" name="level" value="beginner"> С нуля</label>
+                    <label><input type="radio" name="level" value="middle"> Средний</label>
+                    <label><input type="radio" name="level" value="pro"> Продвинутый</label>
+                </div>
+            </div>
+            <div class="cf-group-s">
+                <label class="cf-label">Цена</label>
+                <div class="price-range">
+                    <input type="range" id="priceRange" min="0" max="150000" step="5000" value="150000">
+                    <div>до <strong id="priceRangeVal">150 000 ₽</strong></div>
+                </div>
+            </div>
+            <div class="cf-group-s">
+                <label class="cf-label">Длительность</label>
+                <label><input type="checkbox" id="fShort"> До 3 месяцев</label>
+                <label><input type="checkbox" id="fMed"> 3–6 месяцев</label>
+                <label><input type="checkbox" id="fLong"> Более 6 месяцев</label>
+            </div>
+            <button class="btn-apply-cat" id="applyFiltersBtn">Применить</button>
+            <button class="btn-reset-cat" id="resetFiltersBtn">Сбросить</button>
+        </aside>
+        <div class="catalog-content">
+            <div class="catalog-toolbar-cat">
+                <div id="catCount" class="cat-count"></div>
+                <select class="sort-select" id="catSort">
+                    <option value="popular">По популярности</option>
+                    <option value="price-asc">Цена ↑</option>
+                    <option value="price-desc">Цена ↓</option>
+                    <option value="rating">По рейтингу</option>
+                </select>
+            </div>
+            <div class="courses-grid" id="catalogGrid"></div>
+        </div>
+    </div>
+</div>
+
+<!-- СТРАНИЦА: МЕРОПРИЯТИЯ -->
+<div id="page-events" class="page">
+    <div class="container" style="padding:60px 24px">
+        <h1 class="page-h1">Мероприятия и вебинары</h1>
+        <p class="page-sub">Бесплатные онлайн-события для тех, кто хочет войти в IT</p>
+        <div class="events-grid" id="eventsGrid"></div>
+    </div>
+</div>
+
+<!-- СТРАНИЦА: БЛОГ -->
+<div id="page-blog" class="page">
+    <div class="container" style="padding:60px 24px">
+        <h1 class="page-h1">Журнал SkillUp</h1>
+        <p class="page-sub">Статьи, советы и новости из мира IT-образования</p>
+        <div class="blog-cats">
+            <button class="blog-cat-btn active" data-bc="all">Все</button>
+            <button class="blog-cat-btn" data-bc="programming">Программирование</button>
+            <button class="blog-cat-btn" data-bc="design">Дизайн</button>
+            <button class="blog-cat-btn" data-bc="career">Карьера</button>
+            <button class="blog-cat-btn" data-bc="life">Жизнь в IT</button>
+        </div>
+        <div class="blog-grid" id="blogGrid"></div>
+    </div>
+</div>
+
+<!-- СТРАНИЦА: ТРУДОУСТРОЙСТВО -->
+<div id="page-career" class="page">
+    <div class="container" style="padding:60px 24px">
+        <h1 class="page-h1">Трудоустройство</h1>
+        <p class="page-sub">Находим работу вместе — наша биржа вакансий и поддержка карьерного центра</p>
+        <div class="career-layout">
+            <div class="career-stats">
+                <div class="cs-card"><strong>92%</strong><span>выпускников находят работу</span></div>
+                <div class="cs-card"><strong>3 мес.</strong><span>средний срок поиска работы</span></div>
+                <div class="cs-card"><strong>+85%</strong><span>рост зарплаты после курса</span></div>
+                <div class="cs-card"><strong>500+</strong><span>компаний-партнёров</span></div>
+            </div>
+            <h2 style="margin:40px 0 20px">Актуальные вакансии</h2>
+            <div class="vacancies-list" id="vacanciesList"></div>
+        </div>
+    </div>
+</div>
+
+<!-- СТРАНИЦА: О НАС -->
+<div id="page-about" class="page">
+    <div class="container" style="padding:60px 24px">
+        <h1 class="page-h1">О компании SkillUp</h1>
+        <div class="about-layout">
+            <div class="about-txt">
+                <p>SkillUp — ведущая онлайн-школа IT-профессий в России. Мы работаем с 2017 года и за это время подготовили более 50 000 специалистов в области программирования, дизайна, маркетинга и аналитики.</p>
+                <p>Наша миссия — сделать качественное IT-образование доступным каждому. Мы верим, что любой человек, вне зависимости от возраста и опыта, может освоить востребованную профессию и изменить свою жизнь.</p>
+                <h3 style="margin:24px 0 12px">Наши ценности</h3>
+                <ul class="about-vals">
+                    <li>Практика с первого дня — только реальные проекты</li>
+                    <li>Поддержка на каждом шаге — менторы, кураторы, комьюнити</li>
+                    <li>Прозрачность — честные цены, честные результаты</li>
+                    <li>Результат — трудоустройство как главная цель</li>
+                </ul>
+            </div>
+            <div class="about-numbers">
+                <div class="an-card"><strong>50 000+</strong><span>Студентов обучились</span></div>
+                <div class="an-card"><strong>7 лет</strong><span>На рынке обучения</span></div>
+                <div class="an-card"><strong>200+</strong><span>Преподавателей-практиков</span></div>
+                <div class="an-card"><strong>Топ-3</strong><span>Онлайн-школ России</span></div>
+            </div>
+        </div>
+        <div class="contacts-block">
+            <h2>Контакты</h2>
+            <div class="contacts-grid">
+                <div class="contact-info-blk">
+                    <div class="ci">📍 <div><strong>Адрес</strong><span>г. Москва, ул. Большая Почтовая, 26-40</span></div></div>
+                    <div class="ci">📞 <div><strong>Телефон</strong><span>+7 (800) 100-22-33 (бесплатно)</span></div></div>
+                    <div class="ci">✉️ <div><strong>Email</strong><span>hello@skillup.ru</span></div></div>
+                    <div class="ci">🕐 <div><strong>Работаем</strong><span>Пн–Пт 9:00–21:00, Сб 10:00–18:00</span></div></div>
+                </div>
+                <form class="contact-form-about" id="aboutContactForm">
+                    <h3>Напишите нам</h3>
+                    <input type="text" placeholder="Ваше имя *" required>
+                    <input type="email" placeholder="Email *" required>
+                    <input type="tel" placeholder="Телефон">
+                    <select>
+                        <option>Хочу записаться на курс</option>
+                        <option>Вопрос по обучению</option>
+                        <option>Корпоративное обучение</option>
+                        <option>Партнёрство</option>
+                        <option>Стать преподавателем</option>
+                    </select>
+                    <textarea placeholder="Ваш вопрос" rows="3"></textarea>
+                    <button type="submit" class="btn-submit-about">Отправить</button>
+                    <div class="form-ok" id="aboutFormOk">✅ Мы свяжемся с вами в течение часа!</div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- МОДАЛ: ДЕТАЛЬНАЯ СТРАНИЦА КУРСА -->
+<div class="modal-overlay" id="courseModal">
+    <div class="course-modal">
+        <button class="cm-close" id="cmClose">×</button>
+        <div class="cm-top" id="cmTop"></div>
+        <div class="cm-body">
+            <div class="cm-main" id="cmMain"></div>
+            <div class="cm-sidebar" id="cmSidebar"></div>
+        </div>
+    </div>
+</div>
+
+<!-- МОДАЛ: ОПЛАТА / ЗАПИСЬ -->
+<div class="modal-overlay" id="payModal">
+    <div class="pay-modal">
+        <button class="cm-close" id="pmClose">×</button>
+        <div class="pay-header" id="payHeader"></div>
+        <div id="payBody">
+            <div class="pay-options">
+                <button class="pay-opt active" data-pay="full">Полная оплата</button>
+                <button class="pay-opt" data-pay="installment">Рассрочка</button>
+                <button class="pay-opt" data-pay="trial">Начать бесплатно</button>
+            </div>
+            <div id="payOptionContent"></div>
+            <form id="payForm">
+                <div class="pay-fields" id="payFields"></div>
+                <button type="submit" class="btn-pay" id="paySubmit">Записаться</button>
+            </form>
+            <div class="pay-success" id="paySuccess">
+                <div class="pay-check">✅</div>
+                <h3>Заявка принята!</h3>
+                <p>Мы отправим вам письмо с доступом в течение 30 минут.</p>
+                <button class="btn-close-success" id="closePaySuccess">Отлично!</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- МОДАЛ: ТЕСТ ПРОФЕССИИ -->
+<div class="modal-overlay" id="profTestModal">
+    <div class="prof-test-modal">
+        <button class="cm-close" id="ptClose">×</button>
+        <div class="pt-content" id="ptContent"></div>
+    </div>
+</div>
+
+<!-- МОДАЛ: АВТОРИЗАЦИЯ -->
+<div class="modal-overlay" id="authModal">
+    <div class="auth-modal">
+        <button class="cm-close" id="authClose">×</button>
+        <div class="auth-tabs">
+            <button class="auth-tab active" data-auth="login">Войти</button>
+            <button class="auth-tab" data-auth="reg">Регистрация</button>
+        </div>
+        <div id="authLoginForm">
+            <input type="email" placeholder="Email *" required>
+            <input type="password" placeholder="Пароль *" required>
+            <button class="btn-auth" id="doLogin">Войти в аккаунт</button>
+            <div class="auth-social">
+                <p>Или войти через соцсети:</p>
+                <div class="social-btns">
+                    <button class="sb vk">VK</button>
+                    <button class="sb ya">Я</button>
+                    <button class="sb gl">G</button>
+                </div>
+            </div>
+            <a href="#" class="forgot-pass">Забыл пароль?</a>
+        </div>
+        <div id="authRegForm" style="display:none">
+            <input type="text" placeholder="Имя *" required>
+            <input type="email" placeholder="Email *" required>
+            <input type="tel" placeholder="Телефон *" required>
+            <input type="password" placeholder="Пароль *" required>
+            <label class="agree-label"><input type="checkbox" required> Согласен с <a href="#">условиями</a> и <a href="#">политикой конфиденциальности</a></label>
+            <button class="btn-auth" id="doRegister">Создать аккаунт</button>
+        </div>
+    </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-inner">
+        <div class="fc">
+            <div class="logo" style="margin-bottom:12px;font-size:22px">Skill<strong>Up</strong></div>
+            <p>Онлайн-школа IT-профессий</p>
+            <p>© 2026 SkillUp. Портфолио-проект.</p>
+            <div class="social-links">
+                <a href="#">VK</a>
+                <a href="#">Telegram</a>
+                <a href="#">YouTube</a>
+            </div>
+        </div>
+        <div class="fc">
+            <h4>Курсы</h4>
+            <a href="#">Программирование</a>
+            <a href="#">Дизайн</a>
+            <a href="#">Маркетинг</a>
+            <a href="#">Аналитика</a>
+            <a href="#">Тестирование</a>
+        </div>
+        <div class="fc">
+            <h4>Компания</h4>
+            <a href="#">О нас</a>
+            <a href="#">Мероприятия</a>
+            <a href="#">Журнал</a>
+            <a href="#">Карьера в SkillUp</a>
+            <a href="#">Отзывы</a>
+        </div>
+        <div class="fc">
+            <h4>Помощь</h4>
+            <a href="#">FAQ</a>
+            <a href="#">Трудоустройство</a>
+            <a href="#">Документы и сертификаты</a>
+            <a href="#">Корпоративное обучение</a>
+        </div>
+        <div class="fc">
+            <h4>Контакты</h4>
+            <a href="tel:+78001002233">+7 (800) 100-22-33</a>
+            <a href="mailto:hello@skillup.ru">hello@skillup.ru</a>
+            <p style="font-size:13px;color:#aaa;margin-top:8px">Пн–Пт 9:00–21:00<br>Сб 10:00–18:00</p>
+        </div>
+    </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
